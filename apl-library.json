@@ -1,20 +1,20 @@
 {
-  "name": "propelauth_fastapi",
-  "package": "propelauth-fastapi",
-  "version": "1.0.0",
-  "title": "مكتبة propelauth_fastapi — مكتبة propelauth_fastapi للغة APL للغة APL",
-  "description": "مكتبة propelauth_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة propelauth_fastapi.",
-  "entry": "propelauth_fastapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "propelauth-fastapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "propelauth_fastapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-propelauth_fastapi"
+ "name": "propelauth_fastapi",
+ "package": "propelauth-fastapi",
+ "version": "1.0.0",
+ "title": "مكتبة propelauth_fastapi للغة APL",
+ "description": "مكتبة propelauth_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة propelauth_fastapi.",
+ "entry": "propelauth_fastapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "propelauth-fastapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "propelauth_fastapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-propelauth_fastapi"
 }

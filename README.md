@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة propelauth_fastapi للغة APL
 
 مكتبة propelauth_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `propelauth_fastapi`.
